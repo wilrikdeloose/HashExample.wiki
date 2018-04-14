@@ -1,4 +1,4 @@
-Welcome the this Java example of encryption and hashing of passwords.
+Welcome the documentation of this Java example for encrypting and hashing passwords.
 
 # Software design
 

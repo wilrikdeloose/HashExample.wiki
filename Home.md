@@ -25,4 +25,4 @@ In the following sequence diagram you can see how the encryption algorithm that 
 The next sequence diagram shows the login procedure. From this diagram you can see that the AccountRepository first needs to fetch the salt for the user. With the salt, and the given username, the AccountRepository then checks with the AccountContext whether or not the credentials are correct.
 
 ![Sequence diagram account login](https://github.com/wilrikdeloose/HashExample/blob/master/uml/Sequence%20diagram%202.png)
-[https://raw.githubusercontent.com/wilrikdeloose/HashExample/master/uml/Sequence%20diagram%202.png]((see full screen))
+[(see full screen)](https://raw.githubusercontent.com/wilrikdeloose/HashExample/master/uml/Sequence%20diagram%202.png)

@@ -4,7 +4,7 @@ Welcome the documentation of this Java example for encrypting and hashing passwo
 
 To get a better overview of the code structure the architecture depicted below was made. It shows all the used packages and the dependencies.
 
-![Architecture](https://raw.githubusercontent.com/wilrikdeloose/HashExample/master/uml/Package%20diagram.png | width=100)
+![Architecture](https://raw.githubusercontent.com/wilrikdeloose/HashExample/master/uml/Package%20diagram.png)
 [(see for fullscreen)](https://raw.githubusercontent.com/wilrikdeloose/HashExample/master/uml/Package%20diagram.png)
 
 # Software design

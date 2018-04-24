@@ -1,5 +1,12 @@
 Welcome the documentation of this Java example for encrypting and hashing passwords.
 
+# Software architecture
+
+To get a better overview of the code structure the architecture depicted below was made. It shows all the used packages and the dependencies.
+
+![Architecture](https://raw.githubusercontent.com/wilrikdeloose/HashExample/master/uml/Package%20diagram.png)
+[(see for fullscreen)](https://raw.githubusercontent.com/wilrikdeloose/HashExample/master/uml/Package%20diagram.png)
+
 # Software design
 
 In the sections on this page you get an overview of the most important part of the software design.
